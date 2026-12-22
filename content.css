@@ -1,0 +1,9 @@
+/* Styles for content added to the original book and folder layouts. */
+.work-scroll.object-story .folio-index{grid-template-columns:repeat(2,minmax(0,1fr))}
+.folio-note,.project-note{margin:24px 0;border-top:1px solid #72846b55;padding-top:20px}
+.folio-note h4,.project-note h4{font:1.25rem/1.3 Georgia,serif;margin-bottom:10px}
+.folio-note p,.project-note p{font-size:.875rem;line-height:1.75}
+.about-body .about-interests{border-top:1px solid #cfddda40;padding-top:16px}
+@media(max-width:650px){
+  .work-scroll.object-story .folio-index{grid-template-columns:1fr}
+}

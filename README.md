@@ -1,15 +1,15 @@
 # Portfolio
 
-Personal portfolio site for Sanskar Soni — backend engineer and photographer.
+Finding the Frame is Sanskar Soni’s portfolio about backend engineering and photography.
 
 ## Files
 
-- `index.html` — main portfolio site
-- `portfolio.html` — alternate portfolio version
+- `index.html` opens Finding the Frame, the main portfolio.
+- `portfolio.html` opens the alternate portfolio.
 
 ## Local preview
 
-Open `index.html` in a browser, or serve locally:
+Run a local server from the repository root to load the JavaScript modules.
 
 ```bash
 python3 -m http.server 8000
